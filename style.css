@@ -1,0 +1,8 @@
+/* Adding styling in web Pages*/
+
+button {
+    background-color: lightpink; 
+    border: 2px dot black ;
+    color: black;
+    padding: 10px 20px;
+}
